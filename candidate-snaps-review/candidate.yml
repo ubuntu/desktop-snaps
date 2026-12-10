@@ -9,8 +9,7 @@ epiphany: []
 evince: []
 factory-reset-tools:
 - 63
-firefox:
-- 9313
+firefox: []
 firmware-updater: []
 five-or-more:
 - 210
@@ -84,8 +83,7 @@ snapd-desktop-integration: []
 steam: []
 swell-foop: []
 tali: []
-thunderbird:
-- 1359
+thunderbird: []
 ubuntu-desktop-bootstrap: []
 ubuntu-desktop-init: []
 ubuntu-desktop-installer: []
