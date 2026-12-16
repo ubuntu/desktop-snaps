@@ -8,8 +8,7 @@ epiphany: []
 evince: []
 factory-reset-tools:
 - 63
-firefox:
-- 9362
+firefox: []
 firmware-updater: []
 five-or-more:
 - 210
