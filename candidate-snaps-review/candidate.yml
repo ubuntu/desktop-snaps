@@ -6,8 +6,7 @@ eog:
 - 746
 epiphany: []
 evince: []
-factory-reset-tools:
-- 63
+factory-reset-tools: []
 firefox: []
 firmware-updater: []
 five-or-more:
